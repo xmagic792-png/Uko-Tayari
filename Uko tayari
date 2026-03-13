@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uko Tayari?</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f4f4;color:#222}
+header{background:#111;color:white;padding:20px;text-align:center}
+nav{margin-top:10px}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold}
+section{padding:40px 20px;text-align:center}
+.hero{background:#e63946;color:white;padding:80px 20px}
+.button{display:inline-block;margin:10px;padding:12px 25px;background:#111;color:white;text-decoration:none;border-radius:6px}
+.button.secondary{background:#e63946}
+.card{background:white;padding:30px;margin:20px auto;max-width:700px;border-radius:8px;box-shadow:0 3px 10px rgba(0,0,0,0.1)}
+input,button{padding:12px;margin:8px;width:80%;max-width:400px}
+footer{background:#111;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Uko Tayari? Verify if you are a registered voter here</h1>
+<nav>
+<a href="#home">HOME</a>
+<a href="#events">Events</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h2>Check your voter status and be part of shaping the future.</h2>
+<a class="button" href="#enroll">Verify / Enroll</a>
+</section>
+
+<section id="services">
+<div class="card">
+<h2>Services / Programs</h2>
+<p>This platform helps citizens confirm their voter registration status and participate in civic engagement initiatives.</p>
+<a class="button secondary" href="#enroll">It's Time. Be Part of the Change.</a>
+</div>
+</section>
+
+<section id="enroll">
+<div class="card">
+<h2>Enrollment</h2>
+<p><strong>Sisi Ndio Sifuna?</strong></p>
+<p><strong>KWANI TUKO WANGAPI?</strong></p>
+<p>Join the movement and confirm your participation.</p>
+<button onclick="paymentPrompt()">Count Me In</button>
+</div>
+</section>
+
+<section id="contact">
+<div class="card">
+<h2>Contact</h2>
+<p>You can edit this section with your contact details.</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Uko Tayari</p>
+</footer>
+
+<script>
+function paymentPrompt(){
+alert("Proceed to payment to complete your enrollment.");
+}
+</script>
+
+</body>
+</html>
